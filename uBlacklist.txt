@@ -159,3 +159,6 @@
 *://www.zozen.cn/*
 *://www.zsyxq.cn/*
 *://www.zyhas.cn/*
+
+# AI blogs
+*://jiejue.ai/*
