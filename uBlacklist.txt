@@ -163,3 +163,4 @@
 # AI blogs
 *://jiejue.ai/*
 *://runebook.dev/*
+*://bigolab.com/*
